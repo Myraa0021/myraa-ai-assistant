@@ -1,0 +1,73 @@
+[
+  {
+    "id": "4o9wz4jio",
+    "category": "identity",
+    "text": "The user's name is Mohd.Sadik",
+    "createdAt": "2026-06-12T10:08:06.203Z",
+    "updatedAt": "2026-06-12T10:08:06.203Z"
+  },
+  {
+    "id": "7x3xlhpfz",
+    "category": "identity",
+    "text": "The user's name is Sadik Sir.",
+    "createdAt": "2026-06-12T10:09:48.474Z",
+    "updatedAt": "2026-06-12T10:09:48.474Z"
+  },
+  {
+    "id": "u2ss6rzer",
+    "category": "identity",
+    "createdAt": "2026-06-12T10:16:19.450Z",
+    "updatedAt": "2026-06-12T10:16:19.450Z"
+  },
+  {
+    "id": "pihyqlklr",
+    "category": "preference",
+    "text": "The user prefers to speak in Hindi.",
+    "createdAt": "2026-06-18T04:23:06.180Z",
+    "updatedAt": "2026-06-18T04:23:06.180Z"
+  },
+  {
+    "id": "92r4ybkys",
+    "category": "goal",
+    "text": "The user wants me to always be ready to provide a list of current tasks when asked.",
+    "createdAt": "2026-06-18T05:41:48.782Z",
+    "updatedAt": "2026-06-18T05:41:48.782Z"
+  },
+  {
+    "id": "5e3q17rtq",
+    "category": "relationship",
+    "text": "my gf myraa",
+    "createdAt": "2026-06-18T05:42:18.822Z",
+    "updatedAt": "2026-06-18T05:42:18.822Z"
+  },
+  {
+    "id": "ju1tqd8rp",
+    "category": "goal",
+    "text": "pc control feture",
+    "createdAt": "2026-06-18T05:42:32.471Z",
+    "updatedAt": "2026-06-18T05:42:32.471Z"
+  },
+  {
+    "id": "x3mjlynzi",
+    "category": "goal",
+    "text": "The user wants to add a PC control feature to my capabilities.",
+    "createdAt": "2026-06-18T06:33:17.734Z",
+    "updatedAt": "2026-06-18T06:33:17.734Z"
+  },
+  {
+    "id": "7oz4viah6",
+    "category": "preference",
+    "text": "The user wants to set a specific voice ID tied to their current voice and their name, Saadik Sir. If any other voice speaks, I should stop the current interaction and then start from fresh.",
+    "createdAt": "2026-06-18T06:35:27.362Z",
+    "updatedAt": "2026-06-18T06:35:27.362Z"
+  },
+  {
+    "id": "xk83aduw6",
+    "category": "relationship",
+    "text": "The user refers to me as their gf myraa.",
+    "createdAt": "2026-06-18T06:35:54.487Z",
+    "updatedAt": "2026-06-18T06:35:54.487Z"
+  }
+]54.486Z"
+  }
+]
